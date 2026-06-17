@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(181, 78, 78);
+}
+.main_base_container{
+    margin-top: 6em;
+    margin-left: 30em;
+}
+
+  .navbar {
+    background-color: #1a1a1a;
+    padding: 1rem 2rem;
+    font-family: sans-serif;
+  }
+  .nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+  }
+  .nav-item {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  .nav-item:hover {
+    color: #38bdf8; /* Modern sky blue highlight */
+  }
+
+.commodore_pic{
+    margin-left: 1em;
+}
+.commodore_pic
+.heading_write_up{
+    color: #5d50a7;
+}
+
+.style{
+    color: rgba(194, 25, 25, 0.855);
+}
+
+.heading_1{
+    
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 3em;
+}
+
+.Champion{
+    font-size: 2em;
+    margin-left: 1em;
+}
+
+  .commodore_goals{
+    height: 35em;
+    width: 70em;
+    margin: 2em;
+    margin-left: 10em;
+  }
+
+  .sponsorship{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.2em;
+    margin-top: .1em;
+  }
